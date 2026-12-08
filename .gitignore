@@ -1,0 +1,8 @@
+﻿# .gitignore
+/vendor/
+/.env
+/node_modules/
+/public/uploads/profiles/*
+!/public/uploads/profiles/.htaccess
+!/public/uploads/profiles/.gitkeep
+.DS_Store
