@@ -60,3 +60,9 @@ For an existing database, import `database/migrations/20261116_add_shift_type.sq
 For an existing database, also import `database/migrations/20261116_add_profile_image.sql` once before using profile photos. Ensure `public/uploads/profiles/` is writable by the web server; uploaded images are excluded from source control.
 For an existing database, import `database/migrations/20261123_add_preferred_shift_type_to_swap_requests.sql` once to let staff include a preferred shift type with change requests. Import `database/migrations/20261123_allow_general_shift_change_requests.sql` once to let staff submit a request even when they have no upcoming assigned shift.
 For an existing database, import `database/migrations/20261124_add_department_positions.sql` once to enable department rosters. Then import `database/migrations/20261124_add_shift_position.sql` once to add position details to existing and future shifts.
+
+## Project Demonstration
+
+Watch the demonstration video:
+
+[Hotel Online Shift Scheduling Demo](demonstration/Demo%20Project.%20MP4.mp4)
